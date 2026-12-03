@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-studio-bg: #14121c;
+  --color-studio-text: #f2ecff;
+  --color-studio-muted: #b9b0d6;
+  --color-studio-accent: #ffb84d;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
